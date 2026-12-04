@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="GymPip: your whole fitness day, one free app">
 <meta property="og:description" content="Workouts, cardio, push-ups, food and water, with Pip cheering you on. No subscription. Private by design.">
-<meta property="og:image" content="https://leulmesfin.github.io/gympip/img/03-today.webp">
+<meta property="og:image" content="https://gympip.com/img/03-today.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -70,18 +70,19 @@
   </div>
 </section>
 
-<!-- Download: the only store buttons on the page; the header's Get GymPip button scrolls here. Pip follows the mouse
-     around the card until a store button is clicked, then lands on it (script at the end). -->
+<!-- Download: the only store buttons on the page; the header's Get GymPip button scrolls here. The App Store button
+     links to the app. Pip follows the mouse around the card until the Google Play (coming soon) button is clicked,
+     then lands on it (script at the end). -->
 <section class="section" id="download" aria-labelledby="download-title">
   <div class="cta reveal">
     <div class="pip-spot" aria-hidden="true"><span class="chaser"><img src="img/pip-wave.svg" alt=""><span class="pip-say">Almost here!</span></span></div>
     <h2 id="download-title">Get GymPip</h2>
-    <p>Coming soon to iPhone and Android.</p>
+    <p>Free on iPhone. Android is coming soon.</p>
     <div class="stores">
-      <button class="store" type="button" data-store="the App Store">
+      <a class="store" href="https://apps.apple.com/app/id6838866517">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
-        <span><small>Coming soon</small><b>App Store</b></span>
-      </button>
+        <span><small>Free for iPhone</small><b>App Store</b></span>
+      </a>
       <button class="store" type="button" data-store="Google Play">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
         <span><small>Coming soon</small><b>Google Play</b></span>
@@ -362,7 +363,7 @@
       aim(...offset(event.clientX - 70, event.clientY - 50));
     });
     card.addEventListener('pointerleave', () => { if (!landed) aim(0, 0); });
-    card.querySelectorAll('.store').forEach(button => button.addEventListener('click', () => {
+    card.querySelectorAll('button.store').forEach(button => button.addEventListener('click', () => {
       landed = button; face.src = 'img/pip-cheer.svg'; card.classList.add('landed');
       note.textContent = `GymPip is coming to ${button.dataset.store} soon.`;
       if (!calm) land();

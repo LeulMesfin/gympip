@@ -56,13 +56,13 @@ strong { color: var(--text); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
 .chips li { background: var(--lime-dim); color: var(--lime); border: 1px solid rgba(198, 244, 50, .28); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 700; }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; }
-.store { display: inline-flex; align-items: center; gap: 12px; min-width: 196px; padding: 11px 18px; border-radius: 14px; background: #000; color: #fff; text-decoration: none; border: 1px solid #3a4452; }
+.store { display: inline-flex; align-items: center; gap: 12px; min-width: 196px; padding: 11px 18px; border-radius: 14px; background: #000; color: #fff; text-decoration: none; border: 1px solid #3a4452; transition: border-color .15s ease, transform .15s ease; }
 .store svg { width: 26px; height: 26px; flex: none; }
 .store small { display: block; font-size: 11px; color: #c5ccd3; line-height: 1.2; }
 .store b { display: block; font-size: 18px; line-height: 1.2; }
 .store small { color: var(--lime); font-weight: 700; }
-button.store { font: inherit; text-align: left; cursor: pointer; transition: border-color .15s ease, transform .15s ease; }
-button.store:hover { border-color: var(--lime); transform: translateY(-1px); }
+button.store { font: inherit; text-align: left; cursor: pointer; }
+.store:hover { border-color: var(--lime); transform: translateY(-1px); }
 .hero .fineprint { margin-top: 0; }
 .fineprint { color: var(--muted); font-size: 14px; margin: 16px 0 0; }
 
