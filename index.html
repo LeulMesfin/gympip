@@ -3,36 +3,431 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GymPip</title>
-<meta name="description" content="GymPip: workout plans, cardio, push-ups, food, water and progress in one simple app, with Pip cheering you on. Your data stays on your phone.">
+<title>GymPip: Workout plans, food and water. Free, no subscription.</title>
+<meta name="description" content="GymPip plans your workouts, guides every set and tracks cardio, push-ups, food and water in one free app. No subscription, no ads, and your data stays on your phone.">
+<meta name="theme-color" content="#090D16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GymPip: your whole fitness day, one free app">
+<meta property="og:description" content="Workouts, cardio, push-ups, food and water, with Pip cheering you on. No subscription. Private by design.">
+<meta property="og:image" content="https://leulmesfin.github.io/gympip/img/03-today.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <img src="icon.png" alt="">
-    <a class="brand" href="index.html">GymPip</a>
-    <nav><a href="index.html" aria-current="page">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
 
-  <h1>Train, eat and track, in one simple app.</h1>
-  <p class="lead">GymPip builds your weekly workout plan, guides every set, and keeps your cardio, push-ups, food, water and progress in one place, with Pip, your gym buddy, cheering you on.</p>
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="index.html"><img src="icon.png" alt="">GymPip</a>
+    <nav class="home-nav" aria-label="Main"><a href="#features">Features</a><a href="#pip">Meet Pip</a><a href="#faq">FAQ</a><a href="#maker">About</a><a href="support.html">Support</a></nav>
+    <a class="btn btn-lime btn-small" href="#download">Get GymPip</a>
+  </div>
+</header>
 
-  <div class="points">
-    <div><b>Guided workouts</b><span>A plan for your week, with warm-up, exercises and cool-down.</span></div>
-    <div><b>Cardio and push-ups</b><span>Timed cardio with Pip, and push-ups counted for you.</span></div>
-    <div><b>Food and water</b><span>Log meals, scan barcodes and fill your daily water bottle.</span></div>
-    <div><b>Your progress</b><span>Weight, measurements and weekly streaks at a glance.</span></div>
-    <div><b>Apple Health and Health Connect</b><span>Optional: sync workouts, sleep and heart rate.</span></div>
-    <div><b>Private by design</b><span>Your data stays on your phone. No ads, no tracking.</span></div>
+<main id="main">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="section">
+    <div>
+      <ul class="chips" aria-label="In short"><li>Free</li><li>No subscription</li><li>No ads</li></ul>
+      <h1>Your whole fitness day. <span class="hl">One free app.</span></h1>
+      <p class="lead">GymPip builds your workout plan, guides every set, and tracks your cardio, push-ups, food and water, with Pip, your gym buddy, cheering you on.</p>
+      <p class="fineprint">No account needed. Your data stays on your phone.</p>
+    </div>
+    <div class="hero-art">
+      <svg class="pulse" viewBox="6 6 116 84" aria-hidden="true"><path d="M14 82C24 82 28 70 35 70C42 70 44 82 51 80C58 78 72 30 80 30C88 30 98 66 104 80"/></svg>
+      <div class="phone"><img src="img/03-today.webp" width="585" height="1195" alt="GymPip's Today screen: Lower Body B with Start Workout, the week's schedule and today's exercises."></div>
+      <img class="pip-float" src="img/pip-wave.svg" alt="">
+      <span class="bubble" aria-hidden="true">Let's go!</span>
+    </div>
+  </div>
+</section>
+
+<!-- Why GymPip -->
+<section class="section" aria-labelledby="why-title">
+  <h2 id="why-title">Everything you need. <span class="hl">Nothing you pay for.</span></h2>
+  <p class="intro">Most fitness apps lock your progress behind a monthly subscription. GymPip gives you all of it, free.</p>
+  <div class="why">
+    <article class="reveal">
+      <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
+      <h3>Free, no subscription</h3>
+      <p>Unlimited plans, full history and every feature. No trial that runs out, no paywall, no ads.</p>
+    </article>
+    <article class="reveal">
+      <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+      <h3>Private by design</h3>
+      <p>No account, no tracking. What you log stays on your phone, behind Face ID or your fingerprint if you like.</p>
+    </article>
+    <article class="reveal">
+      <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7h3l1.6-2.2h5.8L16.5 7h3A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.6"/></svg></div>
+      <h3>Meals from a photo</h3>
+      <p>Snap your plate and GymPip lists the foods, on any phone. Or use ChatGPT, Gemini or Claude.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Download: the only store buttons on the page; the header's Get GymPip button scrolls here. Pip follows the mouse
+     around the card until a store button is clicked, then lands on it (script at the end). -->
+<section class="section" id="download" aria-labelledby="download-title">
+  <div class="cta reveal">
+    <div class="pip-spot" aria-hidden="true"><span class="chaser"><img src="img/pip-wave.svg" alt=""><span class="pip-say">Almost here!</span></span></div>
+    <h2 id="download-title">Get GymPip</h2>
+    <p>Coming soon to iPhone and Android.</p>
+    <div class="stores">
+      <button class="store" type="button" data-store="the App Store">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+        <span><small>Coming soon</small><b>App Store</b></span>
+      </button>
+      <button class="store" type="button" data-store="Google Play">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+        <span><small>Coming soon</small><b>Google Play</b></span>
+      </button>
+    </div>
+    <p class="store-note" role="status"></p>
+  </div>
+</section>
+
+<!-- Feature tour. Each row's phone appears in the middle, slides to the left, then the words come in (style.css,
+     "Feature tour"). The last row plays a real meal through an AI app and into GymPip (script at the end). -->
+<section class="section" id="features" aria-labelledby="features-title">
+  <div class="center">
+    <h2 id="features-title">Built for real training days</h2>
+    <p class="intro">From your first set to your last glass of water.</p>
   </div>
 
-  <p>GymPip is available in English, አማርኛ, Español, 한국어, Français, 中文, العربية and हिन्दी.</p>
+  <div class="tour">
+  <div class="feature">
+    <div class="feature-art"><span class="glow"></span><div class="phone"><img src="img/01-plan.webp" width="585" height="1195" loading="lazy" alt="Your plan: Muscle Builder, intermediate, home equipment, 4 days a week for 6 weeks."></div></div>
+    <div class="feature-copy">
+      <h3>A plan made for you</h3>
+      <p>Tell GymPip your goal, level and equipment. It builds your weeks and keeps them on schedule.</p>
+      <ul class="ticks">
+        <li>Gym, home or bodyweight only</li>
+        <li>Warm-up and cool-down picked for the day's muscles</li>
+        <li>Plan length that fits your level</li>
+      </ul>
+    </div>
+  </div>
 
-  <footer>
-    Questions? <a href="mailto:gympip.support@gmail.com">gympip.support@gmail.com</a> · <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a>
-  </footer>
-</div>
+  <div class="feature">
+    <div class="feature-art pair"><span class="glow"></span>
+      <div class="phone"><img src="img/04-log.webp" width="585" height="1195" loading="lazy" alt="Logging a Dumbbell Romanian Deadlift: rest timer, weights and reps for each set."></div>
+      <div class="phone"><img src="img/05-library.webp" width="585" height="1195" loading="lazy" alt="The exercise library, showing shoulder exercises with photos."></div>
+    </div>
+    <div class="feature-copy">
+      <h3>Every set, guided</h3>
+      <p>Clear instructions, a rest timer between sets, and every set saved so you can watch yourself get stronger.</p>
+      <ul class="ticks">
+        <li>64 exercises, each with its own photo</li>
+        <li>Rest timer that keeps going in the background</li>
+        <li>Your best sets and progress over time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-art"><span class="glow"></span><div class="phone"><img src="img/06-pushups.webp" width="585" height="1195" loading="lazy" alt="Push-ups: 21 of 50 today, a 6-day streak, and Pip celebrating a new best set."></div></div>
+    <div class="feature-copy">
+      <h3>Push-ups, counted for you</h3>
+      <p>Put your phone under your chest and go. GymPip counts every rep out loud, and Pip grows with every push-up you do.</p>
+      <ul class="ticks">
+        <li>Hands-free counting</li>
+        <li>Daily goal, streaks and best set</li>
+        <li>Cardio with heart rate from your watch</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-art pair"><span class="glow"></span>
+      <div class="phone"><img src="img/07-fuel.webp" width="585" height="1195" loading="lazy" alt="Fuel: 1,410 calories logged, protein progress and today's food diary."></div>
+      <div class="phone"><img src="img/08-water.webp" width="585" height="1195" loading="lazy" alt="Today's water: 2 of 4 bottles, with one-tap amounts."></div>
+    </div>
+    <div class="feature-copy">
+      <h3>Food and water, made easy</h3>
+      <p>Log meals in seconds, scan a barcode, and fill your daily bottles with one tap.</p>
+      <ul class="ticks">
+        <li>Calories and protein for your goal</li>
+        <li>Barcode scanning and quick add</li>
+        <li>Gentle water reminders</li>
+      </ul>
+    </div>
+  </div>
+  </div>
+  <div class="tour-dots" aria-hidden="true"></div>
+
+  <div class="feature" id="ai-meal">
+    <div class="feature-art"><span class="glow"></span>
+      <div class="phone ai-phone" role="img" aria-label="Example: Snap your meal in GymPip. A photo of grilled chicken, rice and salad is read, and 4 foods, 617 kcal, are added.">
+        <div class="screen" aria-hidden="true">
+          <div class="scene add-food">
+            <div class="status"><b>9:41</b></div>
+            <div class="bar"><b>Add Food</b><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+            <p class="for">Logging for Today</p>
+            <div class="snap-card">
+              <div class="snap-head"><span class="cam"><svg viewBox="0 0 24 24"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7h3l1.6-2.2h5.8L16.5 7h3A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.6"/></svg></span><div><b>Snap your meal</b><small>GymPip's AI reads the photo.</small></div></div>
+              <div class="snap-buttons"><span class="take">Take photo</span><span>Choose photo</span></div>
+            </div>
+            <div class="tiles"><span>Scan barcode</span><span>From your AI</span><span>Enter manually</span></div>
+          </div>
+          <div class="scene reading">
+            <div class="status"><b>9:41</b></div>
+            <div class="bar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><b>Snap your meal</b></div>
+            <div class="shot"><img class="meal" src="img/meal.svg" width="240" height="180" alt=""><i class="sweep"></i><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i></div>
+            <div class="reading-line"><span class="dots"><i></i><i></i><i></i></span><em>Reading your meal…</em></div>
+          </div>
+          <div class="scene gp">
+            <div class="status"><b>9:41</b></div>
+            <div class="bar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><b>Snap your meal</b></div>
+            <p class="hint">Tap a food to check it, or add them all.</p>
+            <ul class="foods">
+              <li><b>Grilled chicken</b><span>150 g · 46 g protein</span><em>248 kcal</em></li>
+              <li><b>White rice</b><span>180 g · 5 g protein</span><em>234 kcal</em></li>
+              <li><b>Mixed salad</b><span>80 g · 1 g protein</span><em>16 kcal</em></li>
+              <li><b>Olive oil</b><span>1 tbsp · 0 g protein</span><em>119 kcal</em></li>
+            </ul>
+            <div class="add">Add all (4)</div>
+            <div class="toast">Added 4 foods for today.</div>
+          </div>
+          <span class="touch"></span>
+        </div>
+      </div>
+    </div>
+    <div class="feature-copy">
+      <h3>Log a meal from a photo</h3>
+      <p>Snap your plate and GymPip lists the foods. Newer phones read it with their own AI, so the photo never leaves the phone; other phones use GymPip's photo reader, which doesn't keep it. Prefer ChatGPT, Gemini or Claude? Paste their answer in From your AI. Free either way, and you check every item before it's saved.</p>
+      <ol class="ai-steps">
+        <li><b>Snap your plate.</b> Take or choose a photo in Add Food.</li>
+        <li><b>GymPip reads it.</b> Every item, oil and sauces too, with portions.</li>
+        <li><b>Check and add.</b> Add them all in one tap.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- Also in GymPip -->
+<section class="section" aria-labelledby="more-title">
+  <div class="center">
+    <h2 id="more-title">Small things that make a big difference</h2>
+  </div>
+  <div class="grid">
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><h3>Cardio on your lock screen</h3><p>Walking, running, cycling and more, with a timer you can see without unlocking.</p></article>
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg></span><h3>Apple Health and Health Connect</h3><p>Optional sync for workouts, steps, sleep and heart rate.</p></article>
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>Cycle diary</h3><p>Optional. Log your cycle and get easier training options on hard days.</p></article>
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><h3>Your progress</h3><p>Weight, measurements, streaks and the muscles you trained.</p></article>
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>App lock</h3><p>Open GymPip with Face ID, your fingerprint or your phone's code.</p></article>
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></span><h3>Your data, your copy</h3><p>Export everything you've logged, any time.</p></article>
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><h3>Themes</h3><p>Dark, light and more. Pick the look you like.</p></article>
+    <article class="reveal"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Friendly reminders</h3><p>Water and check-in nudges that never nag.</p></article>
+  </div>
+</section>
+
+<!-- Comparison -->
+<section class="section" aria-labelledby="compare-title">
+  <div class="center">
+    <h2 id="compare-title">GymPip vs typical fitness apps</h2>
+    <p class="intro">You shouldn't have to pay every month to see your own progress.</p>
+  </div>
+  <table class="compare reveal">
+    <thead><tr><th scope="col">&nbsp;</th><th scope="col" class="us">GymPip</th><th scope="col">Typical fitness apps</th></tr></thead>
+    <tbody>
+      <tr><td>Price</td><td class="us">Free, no subscription</td><td class="them">Monthly subscription for the best parts</td></tr>
+      <tr><td>Ads</td><td class="us">None</td><td class="them">Often</td></tr>
+      <tr><td>Account</td><td class="us">Not needed</td><td class="them">Email sign-up</td></tr>
+      <tr><td>Your data</td><td class="us">Stays on your phone</td><td class="them">Kept on company servers</td></tr>
+      <tr><td>Workouts, food and water</td><td class="us">All in one app</td><td class="them">Usually separate apps</td></tr>
+      <tr><td>AI meal logging</td><td class="us">Free, built in, or with the AI you already use</td><td class="them">Paid extra, if offered</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Languages -->
+<section class="section center" aria-labelledby="lang-title">
+  <h2 id="lang-title">GymPip in 8 languages</h2>
+  <p class="intro">Every screen, every exercise and every plan, translated.</p>
+  <ul class="langs reveal">
+    <li lang="en">English<small>English</small></li>
+    <li lang="am">አማርኛ<small>Amharic</small></li>
+    <li lang="es">Español<small>Spanish</small></li>
+    <li lang="fr">Français<small>French</small></li>
+    <li lang="ar" dir="rtl">العربية<small dir="ltr">Arabic</small></li>
+    <li lang="hi">हिन्दी<small>Hindi</small></li>
+    <li lang="ko">한국어<small>Korean</small></li>
+    <li lang="zh">中文<small>Chinese</small></li>
+  </ul>
+</section>
+
+<!-- Meet Pip -->
+<section class="pip-section" id="pip" aria-labelledby="pip-title">
+  <div class="section center">
+    <h2 id="pip-title">Your gym buddy grows with you</h2>
+    <p class="intro">Pip is a little sun who trains alongside you. Every push-up helps Pip grow, from a tiny spark to a crowned champion. Pip never scolds, only cheers.</p>
+    <ul class="stages reveal">
+      <li><img src="img/pip-stage-0.svg" width="76" height="76" alt=""><b>Spark</b><span>Start</span></li>
+      <li><img src="img/pip-stage-1.svg" width="90" height="90" alt=""><b>Glow</b><span>100 push-ups</span></li>
+      <li><img src="img/pip-stage-2.svg" width="104" height="104" alt=""><b>Flare</b><span>500</span></li>
+      <li><img src="img/pip-stage-3.svg" width="118" height="118" alt=""><b>Blaze</b><span>1,500</span></li>
+      <li><img src="img/pip-stage-4.svg" width="132" height="132" alt=""><b>Champion</b><span>5,000</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="center">
+    <h2 id="faq-title">Good to know</h2>
+  </div>
+  <div class="faq">
+    <details><summary>Is GymPip really free?</summary><p>Yes. Every feature is free: no subscription, no trial, no paywall and no ads.</p></details>
+    <details><summary>Where is my data kept?</summary><p>On your phone. GymPip has no account and no server copy of what you log. You can export it or delete it any time. Read the <a href="privacy.html">privacy policy</a>.</p></details>
+    <details><summary>Do I need a smartwatch?</summary><p>No. A watch adds heart rate to your cardio through Apple Health or Health Connect, but everything else works without one.</p></details>
+    <details><summary>How does logging food with AI work?</summary><p>In <b>Fuel → Add Food</b>, tap <b>Take photo</b> on the <b>Snap your meal</b> card, and GymPip lists the foods. On newer phones (an iPhone 15 Pro or newer with Apple Intelligence on iOS 27, or a recent Android with Gemini Nano, such as a Pixel 9 or Galaxy S25 and newer) the phone's own AI reads it, so the photo never leaves your phone. On other phones GymPip's photo reader reads it and doesn't keep it. You can also use <b>From your AI</b>: tap <b>Ask your AI</b>, pick ChatGPT, Gemini, Claude or another AI app, send a photo, then paste the answer into GymPip. Either way, you see every item before it's saved.</p></details>
+    <details><summary>Can I train at home without equipment?</summary><p>Yes. Choose bodyweight or home equipment when you set up your plan, and GymPip only picks exercises you can do.</p></details>
+    <details><summary>Is this medical advice?</summary><p>No. GymPip gives general fitness and nutrition guidance. Talk to a doctor before big changes to your diet or exercise.</p></details>
+  </div>
+</section>
+
+<!-- Who makes it. The photo is the GitHub profile picture, so it changes when that does. -->
+<section class="section" id="maker" aria-labelledby="maker-title">
+  <div class="maker reveal">
+    <img class="maker-photo" src="https://github.com/leulmesfin.png?size=240" width="240" height="240" alt="" loading="lazy">
+    <h2 id="maker-title">Leul Mesfin</h2>
+    <div class="maker-social"><a class="social" href="https://www.linkedin.com/in/leulmesfin38" rel="me noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.6h.06c.53-1 1.83-1.95 3.77-1.95 4.03 0 4.77 2.6 4.77 6v5.35h-4v-4.74c0-1.13-.02-2.59-1.6-2.59-1.6 0-1.84 1.24-1.84 2.5v4.83h-4z"/></svg></a><a class="social" href="https://github.com/leulmesfin" rel="me noopener" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></div>
+    <p>I make GymPip on my own and keep it free.<br>I hope you enjoy it.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span><img src="icon.png" alt="">© 2026 GymPip</span>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html#delete-account">Delete your data</a>
+    <a href="mailto:gympip.support@gmail.com">gympip.support@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Sections fade in as they scroll into view, and feature rows play their arrival (style.css). Skipped when the
+  // phone asks for less motion.
+  if ('IntersectionObserver' in window && !calm) {
+    const show = options => new IntersectionObserver((entries, watcher) => entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('seen'); watcher.unobserve(entry.target); }
+    }), options);
+    const sections = show({ rootMargin: '0px 0px -8% 0px' }), rows = show({ rootMargin: '0px 0px -30% 0px', threshold: .2 });
+    document.querySelectorAll('.reveal').forEach(el => sections.observe(el));
+    document.querySelectorAll('.feature').forEach(el => rows.observe(el));
+  } else document.querySelectorAll('.reveal, .feature').forEach(el => el.classList.add('seen'));
+
+  // Get GymPip: Pip follows the mouse around the card, just behind and above the pointer, and goes home when it
+  // leaves. Clicking a store button ends the chase: Pip lands on that button and cheers. Touch screens skip the chase.
+  (() => {
+    const card = document.querySelector('.cta'), spot = card && card.querySelector('.pip-spot');
+    if (!spot) return;
+    const pip = spot.querySelector('.chaser'), face = pip.querySelector('img'), note = card.querySelector('.store-note');
+    let x = 0, y = 0, k = 1, tx = 0, ty = 0, tk = 1, frame = 0, landed = null;
+    const glide = () => {
+      x += (tx - x) * .14; y += (ty - y) * .14; k += (tk - k) * .14;
+      const lean = Math.max(-16, Math.min(16, (tx - x) * .12));
+      pip.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${lean.toFixed(1)}deg) scale(${k.toFixed(3)})`;
+      frame = Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(tk - k) * 100 > .4 ? requestAnimationFrame(glide) : 0;
+    };
+    const aim = (nx, ny, size = 1) => { tx = nx; ty = ny; tk = size; if (!frame) frame = requestAnimationFrame(glide); };
+    // How far Pip's centre moves from home to sit at (px, py) on screen, kept inside the card.
+    const offset = (px, py) => {
+      const home = spot.getBoundingClientRect(), box = card.getBoundingClientRect(), half = home.width / 2;
+      const cx = Math.min(box.right - half - 8, Math.max(box.left + half + 8, px));
+      const cy = Math.min(box.bottom - half - 8, Math.max(box.top + half + 8, py));
+      return [cx - home.left - half, cy - home.top - half];
+    };
+    // Landing: beside the button, on its outer side, when the card has room (wide screens); otherwise on its corner.
+    const land = () => {
+      if (!landed) return;
+      const b = landed.getBoundingClientRect(), box = card.getBoundingClientRect();
+      const right = b.left + b.width / 2 >= box.left + box.width / 2, room = right ? box.right - b.right : b.left - box.left;
+      card.classList.toggle('say-left', !right); card.classList.toggle('quiet', room < 220);
+      if (room >= 220) aim(...offset(right ? b.right + 56 : b.left - 56, b.top + b.height / 2 - 8), .8);
+      else aim(...offset(b.right - 12, b.top - 8), .66);
+    };
+    card.addEventListener('pointermove', event => {
+      if (landed || calm || event.pointerType === 'touch') return;
+      aim(...offset(event.clientX - 70, event.clientY - 50));
+    });
+    card.addEventListener('pointerleave', () => { if (!landed) aim(0, 0); });
+    card.querySelectorAll('.store').forEach(button => button.addEventListener('click', () => {
+      landed = button; face.src = 'img/pip-cheer.svg'; card.classList.add('landed');
+      note.textContent = `GymPip is coming to ${button.dataset.store} soon.`;
+      if (!calm) land();
+    }));
+    addEventListener('resize', land);
+  })();
+
+  // Phones: the feature cards swipe sideways; the dots under them show which card is in view.
+  (() => {
+    const tour = document.querySelector('.tour'), dots = document.querySelector('.tour-dots');
+    if (!tour || !dots) return;
+    const cards = [...tour.children];
+    cards.forEach(() => dots.appendChild(document.createElement('i')));
+    const mark = () => {
+      const width = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : 1;
+      const now = Math.max(0, Math.min(cards.length - 1, Math.round(tour.scrollLeft / width)));
+      [...dots.children].forEach((dot, i) => dot.classList.toggle('on', i === now));
+    };
+    tour.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+    mark();
+  })();
+
+  // Log a meal from a photo: plays Snap your meal while the row is on screen (Add Food, Take photo, the photo being read,
+  // the foods, Add all) and lights up the matching step beside it. With less motion, the foods are shown as they end.
+  (() => {
+    const row = document.getElementById('ai-meal');
+    if (!row) return;
+    const screen = row.querySelector('.screen'), touch = screen.querySelector('.touch'), steps = row.querySelectorAll('.ai-steps li');
+    const one = selector => screen.querySelector(selector), line = one('.reading-line em');
+    const LINES = ['Reading your meal…', 'Finding the foods…', 'Estimating portions…'];
+    if (calm || !('IntersectionObserver' in window)) { screen.classList.add('still'); return; }
+    let timers = [], first = true;
+    const at = (ms, run) => timers.push(setTimeout(run, ms));
+    const on = (selector, yes = true) => screen.querySelectorAll(selector).forEach(el => el.classList.toggle('on', yes));
+    const step = n => steps.forEach((li, i) => li.classList.toggle('now', i === n));
+    const tap = selector => {
+      const target = one(selector).getBoundingClientRect(), frame = screen.getBoundingClientRect(), scale = frame.width / screen.offsetWidth;
+      touch.style.left = (target.left - frame.left + target.width / 2) / scale + 'px';
+      touch.style.top = (target.top - frame.top + target.height / 2) / scale + 'px';
+      touch.classList.remove('go'); void touch.offsetWidth; touch.classList.add('go');
+      one(selector).classList.add('pressed');
+    };
+    const reset = () => {
+      screen.classList.remove('at-reading', 'at-foods');
+      screen.querySelectorAll('.on, .pressed').forEach(el => el.classList.remove('on', 'pressed'));
+      line.textContent = LINES[0]; step(-1);
+    };
+    const stop = () => { timers.forEach(clearTimeout); timers = []; };
+    const play = () => {
+      stop(); reset();
+      at(300, () => step(0));
+      at(1400, () => tap('.take'));
+      at(1900, () => { screen.classList.add('at-reading'); step(1); });
+      at(2900, () => { line.textContent = LINES[1]; });
+      at(3900, () => { line.textContent = LINES[2]; });
+      at(4900, () => { screen.classList.add('at-foods'); step(2); });
+      at(5400, () => on('.hint, .foods li, .add'));
+      at(7300, () => tap('.add'));
+      at(7500, () => on('.toast'));
+      at(11500, play);
+    };
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) { stop(); at(first ? 1800 : 300, play); first = false; } else { stop(); reset(); }
+    }, { threshold: .35 }).observe(row);
+  })();
+</script>
 </body>
 </html>
