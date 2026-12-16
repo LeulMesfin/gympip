@@ -258,6 +258,9 @@ button.store { font: inherit; text-align: left; cursor: pointer; }
 .cta h2 { margin-bottom: 10px; }
 .cta p { color: var(--muted); font-size: 18px; margin: 0 0 28px; }
 .cta .stores { justify-content: center; }
+.early { display: inline-block; margin-top: 18px; padding: 11px 20px; border-radius: 999px; border: 1px solid rgba(198, 244, 50, .4); background: var(--lime-dim); color: var(--text); font-size: 15px; text-decoration: none; transition: border-color .15s ease; }
+.early b, .early span { color: var(--lime); }
+.early:hover { border-color: var(--lime); }
 
 /* ---------- Footer (every page) ---------- */
 .site-footer { border-top: 1px solid var(--line); margin-top: 40px; }
