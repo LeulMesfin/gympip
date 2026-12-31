@@ -70,27 +70,23 @@
   </div>
 </section>
 
-<!-- Download: the only store buttons on the page; the header's Get GymPip button scrolls here. The App Store button
-     links to the app. Pip follows the mouse around the card until the Google Play (coming soon) button is clicked,
-     then lands on it (script at the end). Under the buttons, the early access link opens the Android
-     tester group. Remove it when the app is public on Google Play. -->
+<!-- Download: the only store buttons on the page; the header's Get GymPip button scrolls here. Pip follows the mouse
+     around the card and cheers when it is on a store button (script at the end). -->
 <section class="section" id="download" aria-labelledby="download-title">
   <div class="cta reveal">
-    <div class="pip-spot" aria-hidden="true"><span class="chaser"><img src="img/pip-wave.svg" alt=""><span class="pip-say">Almost here!</span></span></div>
+    <div class="pip-spot" aria-hidden="true"><span class="chaser"><img src="img/pip-wave.svg" alt=""></span></div>
     <h2 id="download-title">Get GymPip</h2>
-    <p>Free on iPhone. Android is coming soon.</p>
+    <p>Free on iPhone and Android.</p>
     <div class="stores">
       <a class="store" href="https://apps.apple.com/app/id6838866517">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
         <span><small>Free for iPhone</small><b>App Store</b></span>
       </a>
-      <button class="store" type="button" data-store="Google Play">
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.leulmesfin.formventure">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
-        <span><small>Coming soon</small><b>Google Play</b></span>
-      </button>
+        <span><small>Free for Android</small><b>Google Play</b></span>
+      </a>
     </div>
-    <a class="early" href="https://groups.google.com/g/gympip-testers/about" target="_blank" rel="noopener">On Android? <b>Get early access</b> <span aria-hidden="true">→</span></a>
-    <p class="store-note" role="status"></p>
   </div>
 </section>
 
@@ -331,19 +327,19 @@
   } else document.querySelectorAll('.reveal, .feature').forEach(el => el.classList.add('seen'));
 
   // Get GymPip: Pip follows the mouse around the card, just behind and above the pointer, and goes home when it
-  // leaves. Clicking a store button ends the chase: Pip lands on that button and cheers. Touch screens skip the chase.
+  // leaves. On a store button, Pip cheers. Touch screens skip the chase.
   (() => {
     const card = document.querySelector('.cta'), spot = card && card.querySelector('.pip-spot');
     if (!spot) return;
-    const pip = spot.querySelector('.chaser'), face = pip.querySelector('img'), note = card.querySelector('.store-note');
-    let x = 0, y = 0, k = 1, tx = 0, ty = 0, tk = 1, frame = 0, landed = null;
+    const pip = spot.querySelector('.chaser'), face = pip.querySelector('img');
+    let x = 0, y = 0, tx = 0, ty = 0, frame = 0;
     const glide = () => {
-      x += (tx - x) * .14; y += (ty - y) * .14; k += (tk - k) * .14;
+      x += (tx - x) * .14; y += (ty - y) * .14;
       const lean = Math.max(-16, Math.min(16, (tx - x) * .12));
-      pip.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${lean.toFixed(1)}deg) scale(${k.toFixed(3)})`;
-      frame = Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(tk - k) * 100 > .4 ? requestAnimationFrame(glide) : 0;
+      pip.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${lean.toFixed(1)}deg)`;
+      frame = Math.abs(tx - x) + Math.abs(ty - y) > .4 ? requestAnimationFrame(glide) : 0;
     };
-    const aim = (nx, ny, size = 1) => { tx = nx; ty = ny; tk = size; if (!frame) frame = requestAnimationFrame(glide); };
+    const aim = (nx, ny) => { tx = nx; ty = ny; if (!frame) frame = requestAnimationFrame(glide); };
     // How far Pip's centre moves from home to sit at (px, py) on screen, kept inside the card.
     const offset = (px, py) => {
       const home = spot.getBoundingClientRect(), box = card.getBoundingClientRect(), half = home.width / 2;
@@ -351,26 +347,16 @@
       const cy = Math.min(box.bottom - half - 8, Math.max(box.top + half + 8, py));
       return [cx - home.left - half, cy - home.top - half];
     };
-    // Landing: beside the button, on its outer side, when the card has room (wide screens); otherwise on its corner.
-    const land = () => {
-      if (!landed) return;
-      const b = landed.getBoundingClientRect(), box = card.getBoundingClientRect();
-      const right = b.left + b.width / 2 >= box.left + box.width / 2, room = right ? box.right - b.right : b.left - box.left;
-      card.classList.toggle('say-left', !right); card.classList.toggle('quiet', room < 220);
-      if (room >= 220) aim(...offset(right ? b.right + 56 : b.left - 56, b.top + b.height / 2 - 8), .8);
-      else aim(...offset(b.right - 12, b.top - 8), .66);
-    };
     card.addEventListener('pointermove', event => {
-      if (landed || calm || event.pointerType === 'touch') return;
+      if (calm || event.pointerType === 'touch') return;
       aim(...offset(event.clientX - 70, event.clientY - 50));
     });
-    card.addEventListener('pointerleave', () => { if (!landed) aim(0, 0); });
-    card.querySelectorAll('button.store').forEach(button => button.addEventListener('click', () => {
-      landed = button; face.src = 'img/pip-cheer.svg'; card.classList.add('landed');
-      note.textContent = `GymPip is coming to ${button.dataset.store} soon.`;
-      if (!calm) land();
-    }));
-    addEventListener('resize', land);
+    card.addEventListener('pointerleave', () => aim(0, 0));
+    new Image().src = 'img/pip-cheer.svg';
+    card.querySelectorAll('.store').forEach(link => {
+      link.addEventListener('pointerenter', () => { face.src = 'img/pip-cheer.svg'; });
+      link.addEventListener('pointerleave', () => { face.src = 'img/pip-wave.svg'; });
+    });
   })();
 
   // Phones: the feature cards swipe sideways; the dots under them show which card is in view.
