@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join my group · GymPip</title>
+<meta name="description" content="You're invited to a push-up group on GymPip.">
+<meta property="og:title" content="Join my push-up group on GymPip">
+<meta property="og:description" content="Open the link on your phone to join.">
+<meta property="og:image" content="https://gympip.com/icon.png">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" content="#090D16">
+<link rel="stylesheet" href="style.css">
+<style>
+  .join { max-width: 460px; margin: 0 auto; text-align: center; }
+  .join > img { width: 150px; height: auto; }
+  .join .open { display: block; padding: 17px 24px; border-radius: 999px; background: var(--lime); color: var(--ink); font-weight: 800; font-size: 19px; text-decoration: none; }
+  .join .code { font-size: 32px; font-weight: 800; letter-spacing: 6px; margin: 4px 0 0; user-select: all; }
+  .join .stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="index.html"><img src="icon.png" alt="">GymPip</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <div class="join">
+    <img src="img/pip-wave.svg" alt="">
+    <h1 id="title">You're invited</h1>
+    <p class="lead" id="lead">Join your friend's push-up group on GymPip.</p>
+    <!-- The code is after the # in the address, so it stays in the browser. The button opens the app (App.tsx reads it). -->
+    <div id="invite" hidden>
+      <a class="open" id="open" href="#">Open in GymPip</a>
+      <p class="fineprint">Or open GymPip → Push-ups → Groups → Join a group and enter:</p>
+      <p class="code" id="code"></p>
+    </div>
+    <h2>Don't have GymPip yet?</h2>
+    <p>Install it, then come back and tap the link again.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6838866517"><span><small>Free for iPhone</small><b>App Store</b></span></a>
+      <a class="store" href="https://groups.google.com/g/gympip-testers/about"><span><small>Android</small><b>Get early access</b></span></a>
+    </div>
+  </div>
+</main>
+<script>
+  function show() {
+    var code = (location.hash.slice(1).toUpperCase().match(/^[A-HJ-NP-Z2-9]{8}$/) || [])[0];
+    document.getElementById('invite').hidden = !code;
+    document.getElementById('title').textContent = code ? "You're invited" : 'This link is incomplete';
+    document.getElementById('lead').textContent = code ? "Join your friend's push-up group on GymPip." : 'Ask your friend to send the invite again.';
+    if (!code) return;
+    document.getElementById('code').textContent = code;
+    document.getElementById('open').href = 'formventure://join/' + code;
+  }
+  show(); addEventListener('hashchange', show);
+</script>
+</body>
+</html>
